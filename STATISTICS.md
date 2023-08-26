@@ -14,7 +14,7 @@
  
  > # **SAMPLING**
  A **sample** is obtained by the process of **sampling**.
- # ![](https://github.com/arjunrarjunr/stats_theory/blob/main/data/sampling_methods.png)
+ # ![](https://github.com/arjunrarjunr/stats_theory/blob/main/data/sampling_methods.jpg)
  Sampling methods are classified into two types,
  1. **Probability Sampling Methods**
  2. **Non-Probability Sampling Methods**
