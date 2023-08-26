@@ -14,7 +14,7 @@
  
  > # **SAMPLING**
  A **sample** is obtained by the process of **sampling**.
- # ![](https://github.com/arjunrarjunr/stats_theory/blob/main/data/probability_sampling.png)
+ # ![](https://github.com/arjunrarjunr/stats_theory/blob/main/data/sampling_methods.png)
  Sampling methods are classified into two types,
  1. **Probability Sampling Methods**
  2. **Non-Probability Sampling Methods**
@@ -22,7 +22,7 @@
 
  
  > ## **Probability Sampling Methods**
- [sampling_methods](https://github.com/arjunrarjunr/stats_theory/blob/main/data/probability_sampling.png)
+  # ![](https://github.com/arjunrarjunr/stats_theory/blob/main/data/probability_sampling.png)
  Probability Sampling methods are further classified into four types,
  1. **Simple random sampling**
  2. **Systematic random sampling**
@@ -31,7 +31,7 @@
 
  
  > ## **Non-Probability Sampling Methods**
- # ![sampling_methods](data/non_probability_sampling.png)
+ # ![](https://github.com/arjunrarjunr/stats_theory/blob/main/data/non_probability_sampling.png)
  Non-Probability Sampling methods are further classified into four types,
  1. **Convinience sampling**
  2. **Purposive sampling**
